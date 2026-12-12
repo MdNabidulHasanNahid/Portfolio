@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="/css/styles.css">
+    <meta name="description" content="Md Nabidul Hasan Nahid: ICT student at IIT, Jahangirnagar University and full-stack developer.">
+    <title>Md Nabidul Hasan Nahid | Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <header>
-        <div class="logo">Portfolio</div>
+        <div class="logo">Nahid<span>.</span></div>
         <nav>
             <ul>
-                <li><a href="#" class="logo1">Home</a></li>
+                <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -22,43 +22,72 @@
 
     <section class="main">
         <div class="content">
-            <h1>Hey, I'm <span>Nabidul Hasan Nahid</span></h1>
-            <p>Creative Web Developer & Designer crafting immersive digital experiences.</p>
-            <a href="#" class="btn-primary">Explore My Work</a>
+            <p class="eyebrow">ICT student &middot; Full-stack developer</p>
+            <h1>Hi, I'm <span>Md Nabidul Hasan Nahid</span></h1>
+            <p>I study Information and Communication Technology at IIT, Jahangirnagar University, and I build full-stack web apps: e-commerce, live tracking and admin dashboards. I'm working towards fintech, telecom and security.</p>
+            <div class="actions">
+                <a href="#projects" class="btn-primary">See my projects</a>
+                <a href="https://github.com/NHNahid7" class="btn-secondary" target="_blank" rel="noopener">GitHub</a>
+            </div>
         </div>
         <div class="image">
-            <img src="/images/Spic.jpg" alt="Nabidul Hasan Nahid">
+            <img src="images/Spic.jpg" alt="Md Nabidul Hasan Nahid">
+        </div>
+    </section>
+
+    <section id="about" class="info-section">
+        <h2>Education</h2>
+        <div class="card">
+            <h3>B.Sc. (Hons) in Information and Communication Technology</h3>
+            <p>Institute of Information Technology (IIT), Jahangirnagar University</p>
+            <p class="muted">Session 2022&ndash;23 &middot; currently in 3rd year</p>
+        </div>
+    </section>
+
+    <section id="projects" class="info-section">
+        <h2>Projects</h2>
+        <div class="grid">
+            <article class="card">
+                <h3>Naheed</h3>
+                <p>Fashion e-commerce site for Bangladesh. Cart and checkout with bKash, Nagad (customer submits the transaction ID) or cash on delivery, prices re-checked on the server, Cloudinary product images, order emails and an admin dashboard.</p>
+                <p class="tags">Next.js &middot; TypeScript &middot; Express &middot; MongoDB</p>
+                <a href="https://github.com/NHNahid7/Naheed" target="_blank" rel="noopener">View code &rarr;</a>
+            </article>
+            <article class="card">
+                <h3>JU Bus Tracker</h3>
+                <p>Live campus bus tracking for Jahangirnagar University. Drivers share GPS from their phone and students watch the buses move on a live map.</p>
+                <p class="tags">FastAPI &middot; MySQL &middot; Leaflet &middot; JavaScript</p>
+                <a href="https://github.com/NHNahid7/JU-Bus-Tracker" target="_blank" rel="noopener">View code &rarr;</a>
+            </article>
+            <article class="card">
+                <h3>DiscoDeal</h3>
+                <p>Discount deals website: search and filter offers by shop and category, user deal submissions, favourites and a full admin dashboard. Covered by 65 automated tests.</p>
+                <p class="tags">FastAPI &middot; MySQL &middot; SQLAlchemy &middot; JavaScript</p>
+                <a href="https://github.com/NHNahid7/DiscoDeal" target="_blank" rel="noopener">View code &rarr;</a>
+            </article>
         </div>
     </section>
 
     <section id="skills" class="info-section">
         <h2>Skills</h2>
-        <ul>
-            <li>HTML, CSS, JavaScript</li>
-            <li>React, Node.js</li>
-            <li>Tailwind CSS, Bootstrap</li>
-            <li>Responsive Web Design</li>
-            <li>Git & GitHub</li>
-        </ul>
-    </section>
-
-    <section id="experience" class="info-section">
-        <h2>Experience</h2>
-        <p><strong>Freelance Web Developer</strong> (2023 - Present)</p>
-        <p>Worked on various freelance projects including e-commerce sites, portfolio websites, and admin dashboards using modern tech stacks.</p>
-        <p><strong>Intern @ Samsung</strong> (2022 - 2023)</p>
-        <p>Collaborated in a team to design and develop client websites and internal tools. Focused on UI/UX and frontend functionality.</p>
+        <div class="skills">
+            <div><h3>Languages</h3><p>Python, JavaScript, TypeScript, SQL</p></div>
+            <div><h3>Backend</h3><p>FastAPI, Express, SQLAlchemy, REST APIs, JWT auth</p></div>
+            <div><h3>Frontend</h3><p>Next.js, HTML, CSS, Bootstrap</p></div>
+            <div><h3>Databases</h3><p>MySQL, MongoDB</p></div>
+            <div><h3>Tools</h3><p>Git &amp; GitHub, pytest, Leaflet maps</p></div>
+        </div>
     </section>
 
     <section id="contact" class="info-section">
         <h2>Contact</h2>
-        <p>Email: <a href="mailto:nabidulhasannahid007@gmail.com">nabidul.com</a></p>
-        <p>LinkedIn: <a href="https://linkedin.com/in/nabidul" target="_blank">linkedin.com/in/nabidul</a></p>
-        <p>GitHub: <a href="https://github.com/nabidul" target="_blank">github.com/nabidul</a></p>
+        <p>Email: <a href="mailto:nabidulhasannahid007@gmail.com">nabidulhasannahid007@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/NHNahid7" target="_blank" rel="noopener">github.com/NHNahid7</a></p>
+        <p class="muted">Dhaka, Bangladesh</p>
     </section>
 
     <footer>
-        <p>© 2025 Nabidul Hasan Nahid | All Rights Reserved</p>
+        <p>&copy; 2026 Md Nabidul Hasan Nahid</p>
     </footer>
 </body>
 </html>
