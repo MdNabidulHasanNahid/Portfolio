@@ -1,74 +1,122 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background: rgb(52, 110, 148);
-    color: white;
-    text-align: center;
+    background: #0f2a3d;
+    color: #f2f6f9;
+    line-height: 1.6;
+}
+
+a {
+    color: #ffcc00;
 }
 
 header {
     display: flex;
     justify-content: space-between;
-    padding: 20px;
-    background:black;
-    
+    align-items: center;
+    padding: 16px 40px;
+    background: #000;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 .logo {
     font-size: 24px;
     font-weight: 700;
 }
-.logo1{
-    color: #137751;
+
+.logo span {
+    color: #ffcc00;
 }
 
 nav ul {
     list-style: none;
     display: flex;
-    gap: 20px;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
 }
 
 nav a {
     text-decoration: none;
-    color: white;
-    font-weight: bold;
-    transition: 0.5s;
+    color: #fff;
+    font-weight: 600;
+    transition: color 0.3s;
 }
 
 nav a:hover {
-    color: #137751;
+    color: #ffcc00;
 }
 
 .main {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 80vh;
-    text-align: left;
+    gap: 48px;
+    min-height: 80vh;
+    padding: 40px;
 }
 
 .content {
-    max-width: 50%;
+    max-width: 560px;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 14px;
+    color: #85dfdf;
+    margin: 0;
+}
+
+h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin: 8px 0 16px;
 }
 
 h1 span {
     color: #ffcc00;
 }
 
+.actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.3s, color 0.3s;
+}
+
 .btn-primary {
-    padding: 12px 25px;
     background: #ffcc00;
-    color: black;
-    border: none;
-    cursor: pointer;
-    font-size: 18px;
-    border-radius: 5px;
-    transition: 0.5s;
+    color: #000;
 }
 
 .btn-primary:hover {
     background: #e6b800;
+}
+
+.btn-secondary {
+    border: 2px solid #ffcc00;
+    color: #ffcc00;
+}
+
+.btn-secondary:hover {
+    background: #ffcc00;
+    color: #000;
 }
 
 .image img {
@@ -76,23 +124,94 @@ h1 span {
     height: 300px;
     border-radius: 50%;
     object-fit: cover;
-}
-.info-section ul{
-    list-style: none;
-    color: rgb(133, 223, 223);
+    border: 4px solid #ffcc00;
 }
 
-#skills h2{
-    color: #e6b800;
+.info-section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 48px 24px;
 }
-#experience h2{
-    color: #e6b800;
+
+.info-section h2 {
+    color: #ffcc00;
+    font-size: 30px;
+    margin-top: 0;
 }
-#contact h2{
-    color: #e6b800;
+
+.card {
+    background: #16384f;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card a {
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.tags {
+    color: #85dfdf;
+    font-size: 14px;
+}
+
+.muted {
+    color: #a9bccb;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+}
+
+.skills h3 {
+    color: #85dfdf;
+    margin-bottom: 4px;
+}
+
+.skills p {
+    margin-top: 0;
 }
 
 footer {
+    text-align: center;
     padding: 20px;
     background: rgba(0, 0, 0, 0.6);
+}
+
+@media (max-width: 760px) {
+    header {
+        flex-direction: column;
+        gap: 8px;
+        padding: 12px 16px;
+    }
+
+    .main {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .actions {
+        justify-content: center;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .image img {
+        width: 200px;
+        height: 200px;
+    }
 }
