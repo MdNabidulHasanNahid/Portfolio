@@ -1,12 +1,13 @@
 # Portfolio
 
-A single-page personal portfolio built with plain **HTML and CSS**.
+My personal portfolio: a single responsive page built with plain **HTML and CSS**.
 
 ## Sections
 
-- Hero with name and intro
+- Intro with photo and links
+- Education
+- Projects (Naheed, JU Bus Tracker, DiscoDeal)
 - Skills
-- Experience
 - Contact
 
 ## Files
