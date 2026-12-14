@@ -24,6 +24,6 @@ Open `index.html` in a browser. To publish it free, turn on **GitHub Pages** (Se
 
 ## More of my work
 
-- [Naheed](https://github.com/NHNahid7/Naheed): full-stack fashion e-commerce (Next.js, Express, MongoDB)
-- [JU Bus Tracker](https://github.com/NHNahid7/JU-Bus-Tracker): live campus bus tracking (FastAPI, MySQL, Leaflet)
-- [DiscoDeal](https://github.com/NHNahid7/DiscoDeal): discount deals site with an admin dashboard (FastAPI, MySQL)
+- [Naheed](https://github.com/MdNabidulHasanNahid/Naheed): full-stack fashion e-commerce (Next.js, Express, MongoDB)
+- [JU Bus Tracker](https://github.com/MdNabidulHasanNahid/JU-Bus-Tracker): live campus bus tracking (FastAPI, MySQL, Leaflet)
+- [DiscoDeal](https://github.com/MdNabidulHasanNahid/DiscoDeal): discount deals site that auto-fetches offers from shop websites, with an admin dashboard (FastAPI, MySQL, BeautifulSoup)
